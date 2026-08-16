@@ -1,0 +1,5 @@
+kernel,workers,n_tasks,physical_cores,oversubscribed,time_s,speedup,efficiency
+simulation,1,48,2,False,123.681,1.0,1.0
+simulation,2,48,2,False,73.693,1.678,0.839
+simulation,4,48,2,True,68.424,1.808,0.452
+simulation,8,48,2,True,80.434,1.538,0.192

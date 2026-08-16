@@ -1,0 +1,35 @@
+{
+  "n_train": 1865722,
+  "n_test": 345056,
+  "results": [
+    {
+      "label": "seasonal_naive_baseline",
+      "mae": 3.5019040387647222,
+      "rmse": 23.917179395867393,
+      "mape": 63.94748850080355
+    },
+    {
+      "label": "gbm_point_forecast",
+      "mae": 2.374974854091815,
+      "rmse": 16.594961956371737,
+      "mape": 46.606138385147574
+    }
+  ],
+  "quantile_interval_coverage_pct": 86.46335667254012,
+  "quantile_interval_mean_width": 6.920856827180372,
+  "feature_importance": {
+    "lag_1": null,
+    "lag_2": null,
+    "lag_3": null,
+    "lag_1day": null,
+    "lag_1week": null,
+    "roll_mean_4": null,
+    "supply_lag_1": null,
+    "hour_sin": null,
+    "hour_cos": null,
+    "dow_sin": null,
+    "dow_cos": null,
+    "is_weekend": null,
+    "neighbor_demand_lag1": null
+  }
+}

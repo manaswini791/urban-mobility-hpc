@@ -1,0 +1,6 @@
+policy,n_windows,total_reposition_cost,total_delivered,total_deficit,coverage_frac,service_disparity_cv,estimated_reposition_co2_kg
+no_rebalancing,298,0.0,0.0,585.59,0.0,,0.0
+greedy,298,795.41,538.69,585.59,0.9199,0.2894,318.164
+lp_optimal,298,789.86,538.69,585.59,0.9199,0.3191,315.944
+lp_fair_50,298,742.1,521.37,585.59,0.8903,0.37,296.84
+lp_fair_80,298,742.1,521.37,585.59,0.8903,0.37,296.84

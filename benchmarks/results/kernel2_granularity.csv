@@ -1,0 +1,9 @@
+workers,granularity,n_windows,time_s,speedup_vs_seq
+1,fine (1 window/task),298,1.1012,1.0
+1,coarse (N/workers windows/task),298,1.1099,0.992
+2,fine (1 window/task),298,2.1648,0.509
+2,coarse (N/workers windows/task),298,2.2353,0.493
+4,fine (1 window/task),298,3.93,0.28
+4,coarse (N/workers windows/task),298,3.8537,0.286
+8,fine (1 window/task),298,7.2923,0.151
+8,coarse (N/workers windows/task),298,7.0467,0.156
